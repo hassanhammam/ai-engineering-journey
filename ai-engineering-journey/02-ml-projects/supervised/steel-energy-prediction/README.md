@@ -59,7 +59,7 @@ Open `notebooks/steel_energy.ipynb` and run all cells. The notebook downloads th
 ## Project Structure
 
 ```
-├── data/           # local copy of the dataset (optional)
+
 ├── notebooks/      # EDA, feature engineering, and modeling
 ├── actual_vs_predicted.png
 └── README.md
