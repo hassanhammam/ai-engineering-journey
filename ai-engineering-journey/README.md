@@ -1,5 +1,5 @@
 # AI Engineering Journey
-# AI Engineering Journey
+
 
 A learning log documenting my transition into **AI Engineering**. This repository is not a polished product or a library. It is a record of what I study and build, stage by stage, with the code and notebooks I write along the way.
 
